@@ -1,12 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Laptop</title>
 </head>
 <body>
-    <h2>Laptop</h2>
-    <p>This is a simple laptop template.</p>
+
+{% include 'navbar.html' %}
+
+<div style="padding:30px;">
+    <h1>Laptop Details</h1>
+
+    <table border="1" cellpadding="12" cellspacing="0" width="100%">
+        <tr>
+            <th>Laptop ID</th>
+            <th>Brand</th>
+            <th>Model</th>
+            <th>RAM</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>LAP001</td>
+            <td>Dell</td>
+            <td>Inspiron 15</td>
+            <td>16 GB</td>
+            <td>Available</td>
+        </tr>
+
+        <tr>
+            <td>LAP002</td>
+            <td>HP</td>
+            <td>Pavilion</td>
+            <td>8 GB</td>
+            <td>Issued</td>
+        </tr>
+
+        <tr>
+            <td>LAP003</td>
+            <td>Lenovo</td>
+            <td>IdeaPad</td>
+            <td>16 GB</td>
+            <td>Available</td>
+        </tr>
+    </table>
+</div>
+
 </body>
 </html>

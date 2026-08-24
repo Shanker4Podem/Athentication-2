@@ -1,15 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Movie Card</title>
+    <title>Movie Cards</title>
 </head>
 <body>
-    <div class="movie-card">
-        <h3>{{ movie.title }}</h3>
-        <p>{{ movie.description }}</p>
-        <p>Rating: {{ movie.rating }}</p>
+
+{% include 'navbar.html' %}
+
+<div style="padding:30px;">
+    <h1>Movies</h1>
+
+    <div style="display:flex; gap:20px; flex-wrap:wrap;">
+
+        <div style="width:250px; border:1px solid #ccc; padding:20px;">
+            <h2>Animal</h2>
+            <p>Genre: Action</p>
+            <p>Rating: 8.0/10</p>
+            <button>Watch Now</button>
+        </div>
+
+        <div style="width:250px; border:1px solid #ccc; padding:20px;">
+            <h2>Baahubali</h2>
+            <p>Genre: Action / Drama</p>
+            <p>Rating: 9.0/10</p>
+            <button>Watch Now</button>
+        </div>
+
+        <div style="width:250px; border:1px solid #ccc; padding:20px;">
+            <h2>KGF</h2>
+            <p>Genre: Action</p>
+            <p>Rating: 8.5/10</p>
+            <button>Watch Now</button>
+        </div>
+
     </div>
+</div>
+
 </body>
 </html>

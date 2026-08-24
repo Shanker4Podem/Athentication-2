@@ -1,15 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ID Card</title>
+    <title>Student ID Card</title>
 </head>
 <body>
-    <div class="id-card">
-        <h3>{{ id_card.name }}</h3>
-        <p>{{ id_card.email }}</p>
-        <p>{{ id_card.phone }}</p>
+
+{% include 'navbar.html' %}
+
+<div style="width:350px; margin:50px auto; padding:25px;
+            border:2px solid #222; border-radius:10px;
+            text-align:center;">
+
+    <h2>STUDENT ID CARD</h2>
+
+    <hr>
+
+    <div style="width:100px; height:100px; margin:auto;
+                background:#ddd; padding-top:10px;">
+        Student Photo
     </div>
+
+    <h3>Shanker</h3>
+
+    <p><b>Student ID:</b> STU001</p>
+    <p><b>Course:</b> Python Full Stack</p>
+    <p><b>College:</b> ABC Institute</p>
+    <p><b>Valid Until:</b> 2027</p>
+
+    <button onclick="window.print()"
+            style="padding:10px 20px;">
+        Print ID Card
+    </button>
+
+</div>
+
 </body>
 </html>

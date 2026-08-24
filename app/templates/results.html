@@ -1,12 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Results</title>
 </head>
 <body>
-    <h2>Results</h2>
-    <p>This is a simple results template.</p>
+
+{% include 'navbar.html' %}
+
+<div style="padding:30px;">
+    <h1>Student Results</h1>
+
+    <table border="1" cellpadding="12" cellspacing="0" width="100%">
+        <tr>
+            <th>Subject</th>
+            <th>Maximum Marks</th>
+            <th>Obtained Marks</th>
+            <th>Grade</th>
+        </tr>
+
+        <tr>
+            <td>Python</td>
+            <td>100</td>
+            <td>88</td>
+            <td>A</td>
+        </tr>
+
+        <tr>
+            <td>HTML & CSS</td>
+            <td>100</td>
+            <td>92</td>
+            <td>A+</td>
+        </tr>
+
+        <tr>
+            <td>SQL</td>
+            <td>100</td>
+            <td>85</td>
+            <td>A</td>
+        </tr>
+
+        <tr>
+            <td>JavaScript</td>
+            <td>100</td>
+            <td>80</td>
+            <td>A</td>
+        </tr>
+    </table>
+
+    <h3>Total: 345 / 400</h3>
+    <h3>Percentage: 86.25%</h3>
+
+</div>
+
 </body>
 </html>

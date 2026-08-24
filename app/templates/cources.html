@@ -1,16 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Courses</title>
 </head>
 <body>
-    <h2>Courses</h2>
-    <form method="post">
-        {% csrf_token %}
-        {{ form.as_p }}
-        <button type="submit">Save</button>
-    </form>
+
+{% include 'navbar.html' %}
+
+<div style="padding:30px;">
+    <h1>Available Courses</h1>
+
+    <table border="1" cellpadding="12" cellspacing="0" width="100%">
+        <tr>
+            <th>Course ID</th>
+            <th>Course Name</th>
+            <th>Duration</th>
+            <th>Instructor</th>
+        </tr>
+
+        <tr>
+            <td>C001</td>
+            <td>Python Programming</td>
+            <td>3 Months</td>
+            <td>Mr. Kumar</td>
+        </tr>
+
+        <tr>
+            <td>C002</td>
+            <td>Web Development</td>
+            <td>4 Months</td>
+            <td>Mr. Ravi</td>
+        </tr>
+
+        <tr>
+            <td>C003</td>
+            <td>Database Management</td>
+            <td>2 Months</td>
+            <td>Ms. Priya</td>
+        </tr>
+    </table>
+</div>
+
 </body>
 </html>

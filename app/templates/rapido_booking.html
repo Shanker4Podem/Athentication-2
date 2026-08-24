@@ -1,1 +1,39 @@
 <!DOCTYPE html>
+<html>
+<head>
+    <title>Rapido Booking</title>
+</head>
+<body>
+
+{% include 'navbar.html' %}
+
+<div style="width:400px; margin:50px auto; padding:30px;
+            border:1px solid #ccc;">
+
+    <h2>Rapido Bike Booking</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Pickup Location</label>
+        <input type="text" name="pickup" required
+               style="width:100%; padding:10px; margin:10px 0;">
+
+        <label>Drop Location</label>
+        <input type="text" name="drop" required
+               style="width:100%; padding:10px; margin:10px 0;">
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" required
+               style="width:100%; padding:10px; margin:10px 0;">
+
+        <button type="submit"
+                style="width:100%; padding:12px;">
+            Book Ride
+        </button>
+    </form>
+
+</div>
+
+</body>
+</html>

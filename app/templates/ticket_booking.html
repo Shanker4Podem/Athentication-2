@@ -1,16 +1,54 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ticket Booking</title>
 </head>
 <body>
-    <h2>Ticket Booking</h2>
-    <form method="post">
+
+{% include 'navbar.html' %}
+
+<div style="width:400px; margin:50px auto; padding:30px;
+            border:1px solid #ccc;">
+
+    <h2>Movie Ticket Booking</h2>
+
+    <form method="POST">
         {% csrf_token %}
-        {{ form.as_p }}
-        <button type="submit">Book Ticket</button>
+
+        <label>Select Movie</label>
+        <select name="movie"
+                style="width:100%; padding:10px; margin:10px 0;">
+            <option>Animal</option>
+            <option>Baahubali</option>
+            <option>KGF</option>
+        </select>
+
+        <label>Select Date</label>
+        <input type="date" name="date" required
+               style="width:100%; padding:10px; margin:10px 0;">
+
+        <label>Select Time</label>
+        <select name="time"
+                style="width:100%; padding:10px; margin:10px 0;">
+            <option>10:00 AM</option>
+            <option>2:00 PM</option>
+            <option>6:00 PM</option>
+            <option>9:00 PM</option>
+        </select>
+
+        <label>Number of Tickets</label>
+        <input type="number" name="tickets" min="1" max="10"
+               required
+               style="width:100%; padding:10px; margin:10px 0;">
+
+        <button type="submit"
+                style="width:100%; padding:12px;">
+            Book Ticket
+        </button>
+
     </form>
+
+</div>
+
 </body>
 </html>
